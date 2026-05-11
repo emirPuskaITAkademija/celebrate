@@ -1,0 +1,6 @@
+1;Nike Patike;234
+2;Adidas Patike;180
+3;Toshiba;2000
+4;IPhone 18;4500
+5;Samsung Galaxy S25+;3000
+6;MacBook Pro;90000
