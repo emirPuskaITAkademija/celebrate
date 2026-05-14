@@ -31,7 +31,6 @@ public class RegistrationServlet extends HttpServlet {
     private void processRequest(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
         List<Town> towns = townServiceLocal.findAll();
         request.setAttribute("towns", towns);
-        request.setAttribute("message", "");
         RequestDispatcher requestDispatcher = request.getRequestDispatcher("/WEB-INF/register/registration.jsp");
         requestDispatcher.forward(request, response);
     }

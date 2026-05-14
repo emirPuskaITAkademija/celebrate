@@ -13,7 +13,7 @@ import java.io.IOException;
  * Ovaj {@link LoginServlet} će u respoonse samo vratiti login page.
  * On NEĆE raditi proces obrade zahtjeva/request koji ima username/password.
  */
-@WebServlet(name = "loginServlet", urlPatterns = {"/login", "/authentication"})
+@WebServlet(name = "loginServlet", urlPatterns = {"/login"})
 public class LoginServlet extends HttpServlet {
     @Override
     protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
