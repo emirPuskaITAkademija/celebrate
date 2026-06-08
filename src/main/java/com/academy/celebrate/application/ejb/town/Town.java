@@ -1,5 +1,6 @@
 package com.academy.celebrate.application.ejb.town;
 
+import com.academy.celebrate.application.ejb.country.Country;
 import jakarta.persistence.*;
 
 import java.io.Serializable;
@@ -16,6 +17,10 @@ public class Town implements Serializable {
 
     @Column(name = "name")
     private String name;
+
+    @ManyToOne
+    @JoinColumn(name = "id_country")
+    private Country country;
 
     public Town() {
     }
@@ -34,6 +39,14 @@ public class Town implements Serializable {
 
     public void setName(String name) {
         this.name = name;
+    }
+
+    public Country getCountry() {
+        return country;
+    }
+
+    public void setCountry(Country country) {
+        this.country = country;
     }
 
     @Override
